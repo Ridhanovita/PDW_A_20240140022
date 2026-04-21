@@ -1,0 +1,39 @@
+/* style.css */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #2880b9;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Content Container */
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Form Styling */
+fieldset {
+    border: 1px solid #ccc;
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+}
